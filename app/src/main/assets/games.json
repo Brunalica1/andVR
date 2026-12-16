@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "slot": 1,
+      "originalTitle": "The Climb",
+      "status": "playable-slice",
+      "identitySource": "user specification",
+      "preservedMechanic": "Look at a hold to identify/select it, then explicitly grab it.",
+      "notes": "Stage 1 includes a gaze-to-grab route, stamina, checkpoints, and completion state."
+    },
+    {
+      "slot": 2,
+      "originalTitle": null,
+      "status": "blocked-awaiting-original-project",
+      "notes": "Do not replace or invent this game. Import its source project and assets."
+    },
+    {
+      "slot": 3,
+      "originalTitle": null,
+      "status": "blocked-awaiting-original-project",
+      "notes": "Do not replace or invent this game. Import its source project and assets."
+    },
+    {
+      "slot": 4,
+      "originalTitle": null,
+      "status": "blocked-awaiting-original-project",
+      "notes": "Do not replace or invent this game. Import its source project and assets."
+    }
+  ]
+}
